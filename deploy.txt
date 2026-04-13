@@ -1,0 +1,21 @@
+D:\mes_project>python -m venv venv
+
+D:\mes_project>venv\Scripts\activate
+
+(venv) D:\mes_project>uvicorn backend.main:app --reload
+
+
+<<<<<<<Streamlit graphs>>>>>>>>
+
+D:\mes_project>python -m venv venv
+Error: [Errno 13] Permission denied: 'D:\\mes_project\\venv\\Scripts\\python.exe'
+
+D:\mes_project>venv\Scripts\activate
+
+(venv) D:\mes_project>python -m streamlit run dashboard/app.py
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://192.168.101.7:8501
+
