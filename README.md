@@ -115,5 +115,14 @@ Achyut Luitel
 
 ## Output
 
+![Image 1](im1.png)
+![Image 2](im2.png)
+![Image 3](im3.png)
+![Image 4](im4.png)
+![Image 4](im5.png)
+![Image 4](im6.png)
+![Image 4](im7.png)
+![Image 4](im8.png)
+![Image 4](im9.png)
 
-
+---
